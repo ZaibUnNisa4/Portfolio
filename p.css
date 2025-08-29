@@ -1,0 +1,365 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Heebo', Arial, sans-serif;
+    line-height: 1.6;
+    color: wheat;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    text-shadow: black 1px 1px 2px;
+}
+
+.background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1;
+}
+
+#background-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: translate(-50%, -50%);
+    filter: brightness(0.7);
+}
+
+header {
+    padding: 20px 0;
+    background-color: gray;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    max-width: 1152px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: right;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: wheat;
+    text-decoration: none;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 33px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: wheat;
+    font-size: 20px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+    color: white;
+}
+
+.navbar a.active {
+    font-weight: bold;
+    color: yellow;
+}
+
+#hero {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 100px;
+    margin: 0;
+    width: 100%;
+}
+
+.content {
+    max-width: 1152px;
+    margin: 0 auto;
+    padding: 100px 10px 100px 60px;
+    display: flex;
+    align-items: center;
+    gap: 115px;
+    width: 100%;
+}
+
+.text {
+    flex: 1;
+    max-width: 506px;
+    text-shadow: black 1px 1px 2px;
+}
+
+.hero-text h1 {
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 60px;
+    color: #21243D;
+    margin-bottom: 70px;
+    text-shadow: black 2px 2px 2px;
+}
+
+.hero-text p {
+    font-size: 16px;
+    line-height: 23.5px;
+    color: wheat;
+    padding: 20px 50px;
+    text-shadow: black 1px 1px 2px;
+}
+
+.image img {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+    animation: float 4s ease-in-out infinite;
+    box-shadow: 0 10px 54px rgba(245, 218, 66, 0.7);
+    filter: blur(1.5px);
+
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+.download {
+    display: inline-block;
+    background-color: gray;
+    color: wheat;
+    padding: 10px 10px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 2px;
+    transition: background-color 0.3s ease;
+}
+
+.download:hover {
+    background-color: black;
+}
+
+#work {
+    max-height: auto;
+    /* or set a fixed smaller height if needed */
+    padding: 20px 40px 20px 40px;
+    /* less padding */
+    overflow: hidden;
+    /* prevent overflow */
+    max-width: 1152px;
+    margin: 0 auto;
+}
+
+.works-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    /* reduce gap between grid items */
+    padding: 0;
+}
+
+/* Reduce padding inside each work item */
+.work-item {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    /* less padding */
+    border-radius: 20px;
+    box-shadow: 0 6px 24px rgba(245, 218, 66, 0.4);
+    margin: 10px 0;
+    /* reduce vertical margins */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+/* Make images smaller to reduce container height */
+.work-image img {
+    border-radius: 16px;
+    width: 100%;
+    height: 350px;
+    /* smaller height */
+    object-fit: cover;
+    box-shadow: 0 4px 18px rgba(33, 36, 61, 0.8);
+}
+
+.work-item:hover {
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 0 10px 54px rgba(245, 218, 66, 0.7);
+    z-index: 10;
+}
+
+
+
+.work-content h3 {
+    margin-top: 16px;
+    font-weight: 700;
+    color: wheat;
+    font-size: 1.8rem;
+}
+
+.year {
+    background: wheat;
+    color: #222;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-weight: 800;
+    font-size: 1rem;
+    display: inline-block;
+    margin-top: 8px;
+}
+
+.work-content p {
+    margin-top: 12px;
+    color: #f5f5dcdd;
+    font-size: 0.8rem;
+    line-height: 1.4;
+}
+
+
+#contact-form {
+    max-width: 850px;
+    margin: 40px auto 60px;
+    padding: 20px;
+    background-color: gray;
+    border-radius: 8px;
+    box-shadow: 0 10px 54px rgba(245, 218, 66, 0.7);
+}
+
+#contact-form h2 {
+    text-align: center;
+    color: wheat;
+    margin-bottom: 20px;
+    font-size: 2.2rem;
+}
+
+#contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#contact-form label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: wheat;
+}
+
+#contact-form input {
+    padding: 10px 15px;
+    font-size: 1rem;
+    border: 1px solid lightgray;
+    border-radius: 4px;
+}
+
+#contact-form input:focus {
+    border-color: wheat;
+    outline: none;
+}
+
+#contact-form button {
+    padding: 12px;
+    font-size: 1.1rem;
+    background-color: black;
+    color: wheat;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#contact-form button:hover {
+    background-color: lightslategray;
+}
+
+footer {
+    background-color: grey;
+    padding: 15px 15px;
+}
+
+footer .container {
+    max-width: 1152px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.social-icons {
+    display: flex;
+    gap: 25px;
+}
+
+.social-icons img {
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+}
+
+.contact {
+    max-width: 600px;
+}
+
+.contact-details {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    font-weight: bold;
+    font-size: 1rem;
+    color: wheat;
+    white-space: nowrap;
+}
+
+.contact-details p {
+    margin: 0;
+}
+
+@keyframes gentleFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+.image img,
+#hero .content {
+    animation: gentleFloat 7s ease-in-out infinite;
+    will-change: transform;
+}
+
+.work-image img:hover {
+    transform: rotateX(7deg) rotateY(14deg) scale(1.05);
+    transition: transform 0.3s ease;
+    box-shadow: 0 15px 40px rgba(245, 218, 66, 0.8);
+    cursor: pointer;
+}
